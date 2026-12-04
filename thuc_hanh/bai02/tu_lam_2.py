@@ -1,0 +1,10 @@
+diem=10
+diem+=3
+print(diem)
+print(type(diem))
+diem/=2
+print(diem)
+print(type(diem))
+diem//=2
+print(diem)
+print(type(diem))
