@@ -8,9 +8,14 @@ try:
         don_vi=n%10
         tong=hang_tram+hang_chuc+don_vi
         so_dao=don_vi*100+hang_chuc*10+don_vi
+        Amstrong=hang_tram**3+hang_chuc**3+don_vi**3
         print(tong)
         print(so_dao)
         if(so_dao==n):
+            print(True)
+        else:
+            print(False)
+        if(Amstrong==n):
             print(True)
         else:
             print(False)
